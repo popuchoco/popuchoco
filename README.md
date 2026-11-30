@@ -74,7 +74,7 @@
 | Project | One-liner |
 | --- | --- |
 | [QHora-CLI](https://github.com/popuchoco/QHora-CLI) | 為 QHora-301W 提供唯讀 CLI／stdio MCP，整合 QuRouter Web API、固定 SSH 診斷與 Uptime Kuma 狀態頁；不提供路由器設定修改或任意 shell。 |
-| [Wi-Fi Extender CLI](https://github.com/popuchoco/Wi-Fi-Extention-Cli) | 為 D-Link DAP-1325 Rev A 與 ZyXEL WRE2206 V1.00 提供唯讀狀態查詢與離線模擬；實機查詢需互動確認，不掃描網路或修改設備設定。 |
+| [Wi-Fi Extender CLI](https://github.com/popuchoco/Wi-Fi-Extention-Cli) | 為範圍擴展器（Repeater）／訊號延伸器（Extender）設計的純文字唯讀工具；使用前應確認同一網路環境下，透過其他 AP 能否正常讀取裝置設定頁，避免網路環境與涵蓋範圍限制干擾判斷。考量 Mesh 技術逐漸成熟、此類裝置可能進入 EOL，宜先衡量使用情境與涵蓋範圍限制。 |
 
 ## Education Projects
 
