@@ -18,21 +18,21 @@
 
 ## What I build
 
-我喜歡處理那些「硬體還好好的，只是軟體先離場」的問題；也重視可驗證的資料、清楚的能力邊界與本機優先設計。
+我的專案橫跨 Android／IoT、氣象資料與系統工具；共同主軸是把舊裝置、複雜資料與難以排查的問題，整理成可驗證、可操作且能力範圍清楚的工具。我偏好本機優先、低侵入的做法：先釐清實際情境與限制，再選擇合適技術。
 
-- **Android & Systems** — Android IoT 復原、網路診斷、NAS 維運與 Windows 工具。
-- **Weather & Data** — 氣象電碼解析、颱風路徑比較與衛星強度分析。
-- **Web & Interactive** — 日常計算、教育故事、經營模擬與策略遊戲。
+- **裝置相容與連線** — 延續 Android／IoT 舊裝置的使用壽命，處理 BLE、Wi-Fi Direct、本機監測與控制。
+- **資料解析與驗證** — 解碼氣象資料、檢核格式與結果，並比較多來源預報、整理成視覺化資訊。
+- **診斷工具與互動應用** — 開發 NAS／網路／Windows 工具，以及瀏覽器端的教育內容、模擬與遊戲。
 
 ## 技術與取向
 
-| 領域 | 技術與實作 |
-| --- | --- |
-| Android／IoT | Kotlin、Java、BLE、Wi-Fi Direct；舊裝置相容、連線與本機控制。 |
-| 氣象資料 | WMO／ICAO TAC、ATCF、Dvorak／DVTS；解析、驗證、比較與視覺化。 |
-| 系統工具 | Python、Rust、C#、VB.NET；CLI／MCP、Windows 工具、NAS、路由器與 Wi-Fi 設備診斷。 |
-| Web | HTML、CSS、JavaScript；純前端工具、互動故事與遊戲。 |
-| 工程取向 | Local-first、隱私優先、唯讀優先、明確標示限制；重視自動化測試與 GitHub Actions CI。 |
+| 領域 | 技術 | 專案中展現 |
+| --- | --- | --- |
+| Android／IoT | Kotlin、Java、BLE、Wi-Fi Direct | 舊裝置相容、連線流程、本機監測與控制。 |
+| 氣象資料 | WMO／ICAO TAC、ATCF、Dvorak／DVTS | 電碼解析與驗證、多來源路徑比較、趨勢分析與視覺化。 |
+| CLI／系統診斷 | Python、Rust、C#、VB.NET；CLI／MCP | Windows、NAS、路由器與 Wi-Fi 設備工具；優先採唯讀、範圍明確的操作。 |
+| Web／互動 | HTML、CSS、JavaScript | 純前端工具、教育互動、情境模擬與遊戲。 |
+| 工程取向 | Local-first、隱私優先、唯讀優先 | 清楚說明能力邊界與限制，並以自動化測試和 GitHub Actions CI 驗證變更。 |
 
 ## IoT Rebuild
 
