@@ -30,7 +30,7 @@
 | --- | --- |
 | Android／IoT | Kotlin、Java、BLE、Wi-Fi Direct；舊裝置相容、連線與本機控制。 |
 | 氣象資料 | WMO／ICAO TAC、ATCF、Dvorak／DVTS；解析、驗證、比較與視覺化。 |
-| 系統工具 | Python、Rust、C#、VB.NET；CLI／MCP、Windows 工具、QNAP／ASUSTOR NAS 診斷。 |
+| 系統工具 | Python、Rust、C#、VB.NET；CLI／MCP、Windows 工具、NAS、路由器與 Wi-Fi 設備診斷。 |
 | Web | HTML、CSS、JavaScript；純前端工具、互動故事與遊戲。 |
 | 工程取向 | Local-first、隱私優先、唯讀優先、明確標示限制；重視自動化測試與 GitHub Actions CI。 |
 
@@ -58,6 +58,7 @@
 | [Network Diagnostic Tool](https://github.com/popuchoco/NetworkDiagTool) | 把 Ping、TCP、路由、DNS、ARP、Proxy 與網卡狀態集中在一個 Windows 診斷介面。 |
 | [Rho Viewer](https://github.com/popuchoco/Rho-Viewer) | 瀏覽與分析 `.rho` 封存檔，預覽、匯出並播放其中的音訊資源。 |
 | [Android Network Diag](https://github.com/popuchoco/android-network-diag) | 在 Android 上驗證 DNS、HTTPS、網路狀態與公開 IP，並比較網路變更前後的實際連線結果。 |
+| [AGY-CLI-TW](https://github.com/popuchoco/AGY-CLI-TW) | 為 Google Antigravity CLI 加入台灣繁體中文代理回覆、狀態列與 `/zh-tw` 技能；Windows 啟動器可選擇性翻譯部分 TUI，並明確標示其實驗性範圍。 |
 
 ## NAS Operations
 
@@ -67,6 +68,13 @@
 | [ASUSTOR NAS CLI](https://github.com/popuchoco/asustor-nas-cli) | 面向 ADM 的安全優先 CLI／唯讀 MCP：檢查系統、儲存、RAID、磁碟拓樸與 SMART，並進行有限範圍的 DeadBolt 指標稽核；平台驅動模組操作僅於相容性驗證與明確確認後開放。 |
 | [AdGuard Home QNAP Extension](https://github.com/popuchoco/AdGuard-Home-QNAP-Extension) | 為 TS-431K／ARMv7 設計的低資源唯讀監控 Dashboard，整合 AdGuard Home、Uptime Kuma、QTS 與 QuRouter；目前 repository 提供設計與 API 契約，尚未部署成品。 |
 | [Project Nanako](https://github.com/popuchoco/Project-Nanako) | Windows 本機檔案空間原型，提供使用者／權限、檔案管理與私人網路 HTTPS 存取；SMB 尚未實作，並非正式 NAS 替代品。 |
+
+### NP Tool
+
+| Project | One-liner |
+| --- | --- |
+| [QHora-CLI](https://github.com/popuchoco/QHora-CLI) | 為 QHora-301W 提供唯讀 CLI／stdio MCP，整合 QuRouter Web API、固定 SSH 診斷與 Uptime Kuma 狀態頁；不提供路由器設定修改或任意 shell。 |
+| [Wi-Fi Extender CLI](https://github.com/popuchoco/Wi-Fi-Extention-Cli) | 為 D-Link DAP-1325 Rev A 與 ZyXEL WRE2206 V1.00 提供唯讀狀態查詢與離線模擬；實機查詢需互動確認，不掃描網路或修改設備設定。 |
 
 ## Education Projects
 
