@@ -66,6 +66,8 @@
 | --- | --- |
 | [QNAP NAS CLI](https://github.com/popuchoco/qnap-nas-cli) | 面向 QTS 5.x 的唯讀診斷 CLI／MCP：檢查 NAS 健康、儲存、RAID、磁碟拓樸、網路與 Tailscale／Container Station 狀態，並匯出已遮蔽的相容性資料；目前不提供 Synology-SA 事件掃描、封鎖或修復功能。 |
 | [ASUSTOR NAS CLI](https://github.com/popuchoco/asustor-nas-cli) | 面向 ADM 的安全優先 CLI／唯讀 MCP：檢查系統、儲存、RAID、磁碟拓樸與 SMART，並進行有限範圍的 DeadBolt 指標稽核；平台驅動模組操作僅於相容性驗證與明確確認後開放。 |
+| [Buffalo Access Bridge](https://github.com/popuchoco/Buffalo-Access-Bridge) | 以 ACP 診斷 Buffalo NAS，並依精確 profile 管理限時 SSH／Telnet 通道；目前僅驗證 LS520DE 韌體 4.54，屬非官方工具，啟用遠端服務有明確風險。 |
+| [Ubuntu to Buffalo NAS](https://github.com/popuchoco/Ubuntu-To-Buffalo-NAS) | 以互動式腳本在 Ubuntu 24.04 掛載 NAS SMB 分享，設定 systemd 自動掛載、閒置卸載與權限受限的 credentials；目前一次設定一個分享。 |
 | [AdGuard Home QNAP Extension](https://github.com/popuchoco/AdGuard-Home-QNAP-Extension) | 為 TS-431K／ARMv7 設計的低資源唯讀監控 Dashboard，整合 AdGuard Home、Uptime Kuma、QTS 與 QuRouter；目前 repository 提供設計與 API 契約，尚未部署成品。 |
 | [Project Nanako](https://github.com/popuchoco/Project-Nanako) | Windows 本機檔案空間原型，提供使用者／權限、檔案管理與私人網路 HTTPS 存取；SMB 尚未實作，並非正式 NAS 替代品。 |
 
@@ -83,6 +85,8 @@
 | [現金怎麼配｜新台幣拆鈔計算器](https://github.com/popuchoco/how-much-NTD-for-this) | 金錢與數學素養 | 精確計算新台幣紙鈔與硬幣的拆分組合及補足配法，並以生活例子練習估算與捨入；純前端，金額不儲存也不上傳。 |
 | [你有禮貌嗎？](https://github.com/popuchoco/how-dare-you) | 生活禮儀與公共情境 | 透過六個家庭與公共場所情境，思考禮貌、現場指引與彼此需求；不設分數或人格排名。 |
 | [夜嵐夜市](https://github.com/popuchoco/yelan-night-market) | 經營與經濟素養 | 以 2.5D 斜視角經營台灣港邊夜市，體驗成本、現金流、投資與會計週期。 |
+| [網路現場手冊｜網路設備互動圖鑑](https://github.com/popuchoco/Networking-Products-Basic) | 網路設備與協定素養 | 以互動教材走讀交換、封裝、VLAN、路由、MQTT 與網路效能，搭配循序學習路徑、情境測驗及名詞表；數值為合成示例，非實機擷取。 |
+| [資料的去處｜儲存媒介互動圖譜](https://github.com/popuchoco/Storage-Products-Basic) | 儲存媒介與資料保護 | 以互動學習圖譜介紹儲存媒介、NAS、檔案／區塊協定、資料傳輸與 3–2–1 備份還原；附搜尋名詞表，下載實驗僅為示意。 |
 
 ## Computer Games
 
